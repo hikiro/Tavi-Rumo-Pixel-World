@@ -37,3 +37,8 @@ Do not claim an MP4 validates gameplay, do not claim source descriptions prove s
 - Documentation-only action: created branch recovery from adbbc265df8fdea12d0e71ef1d746864bed7045d, added the dated review record, and linked it here. No game code, artwork, rig, vendor source, or DINO V5 core was modified.
 - Gate remains BLOCKED: obtain the authentic local archives, verify SHA-256, preserve unchanged under legacy/original-v5/, then perform original-versus-reconstruction visual and runtime tests. Keep issue #1 open and do not promote the preview or provisional rig.
 
+
+
+## Post-commit validation
+
+The documentation-only recovery commit 1a2660a64028e96970f3e5962d0c2a660c1fff43 triggered [GitHub Actions run 46326090200](https://github.com/hikiro/Tavi-Rumo-Pixel-World/actions/runs/46326090200). The run completed successfully on 2026-11-29 23:57:49 UTC. The source-check job ran npm test and reported: HTML source parse PASS; 1,680 procedural pose frames and 1,925 contact samples PASS (original source fidelity still not established); vendor reference SHA, 16-bone GBot hierarchy, eight cutout textures, finite pivots, and license checks PASS. No code or asset files were changed by the recovery review. This CI result validates repository checks only, not visual fidelity or native Godot/browser playback.
