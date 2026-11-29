@@ -25,3 +25,15 @@
 
 ## Regression rules
 Do not claim an MP4 validates gameplay, do not claim source descriptions prove sprites are recovered, and keep original approved content byte-for-byte.
+
+## Review — 2026-11-30 (recovery branch)
+
+- Inspected repository branches, recent commits, open issues/PRs, current source tree, manifests, provenance records, tests, and the latest GitHub Actions run.
+- Latest reviewed main commit: adbbc265df8fdea12d0e71ef1d746864bed7045d (2026-11-23 00:18:48 UTC). At review time, main was the only existing branch; no open PRs were present.
+- Open blocker: [issue #1](https://github.com/hikiro/Tavi-Rumo-Pixel-World/issues/1), original DINO Engine V5 rigs and Godot source. The manifest still says the original archive bytes are not in this repository and are local-only/not in Drive. No original assets were recovered in this review.
+- Preserve user-approved DINO Engine V5 and its original dinosaur layered-sprite rig unchanged. The user rejected procedural rigging V0.2 and requested reference-point rigging. GBot and the MIT pixel-cutout project remain isolated engineering references only; Godot 4.7 is documented for those reference projects, not approved as a production-engine replacement.
+- Provenance discrepancy recorded in docs/REVIEW_2026-11-30.md: issue/provenance archive names and paths do not exactly match the manifest. No filenames or hashes were changed without the actual local bytes.
+- Latest CI evidence: [run 45088030818](https://github.com/hikiro/Tavi-Rumo-Pixel-World/actions/runs/45088030818) passed npm test: HTML source parse, 1,680 procedural pose frames, 1,925 contact samples, and vendor reference SHA/hierarchy/license checks. The output explicitly does not establish original source fidelity. CI does not test native Godot playback, live browser gameplay, or visual likeness.
+- Documentation-only action: created branch recovery from adbbc265df8fdea12d0e71ef1d746864bed7045d, added the dated review record, and linked it here. No game code, artwork, rig, vendor source, or DINO V5 core was modified.
+- Gate remains BLOCKED: obtain the authentic local archives, verify SHA-256, preserve unchanged under legacy/original-v5/, then perform original-versus-reconstruction visual and runtime tests. Keep issue #1 open and do not promote the preview or provisional rig.
+

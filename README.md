@@ -53,3 +53,8 @@ Use **Godot 4.7** to open these as **separate projects**:
 - `third_party/godot-pixel-cutout-rig/` — choose built-in rig or platformer demo.
 
 These have not been launched in a native Godot runner in this session; the GitHub Actions `npm test` job checks repository source integrity, asset SHA, joint hierarchy and coordinate finiteness, not visual animation fidelity.
+
+
+## Latest recovery review
+
+See [the 30 November 2026 recovery review](docs/REVIEW_2026-11-30.md) for the current branch/CI audit, user-approved engine constraints, unresolved archive provenance, fidelity gaps, and recovery gates.
