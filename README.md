@@ -57,4 +57,4 @@ These have not been launched in a native Godot runner in this session; the GitHu
 
 ## Latest recovery review
 
-See [the 30 November 2026 recovery review](docs/REVIEW_2026-11-30.md) for the current branch/CI audit, user-approved engine constraints, unresolved archive provenance, fidelity gaps, and recovery gates.
+See [the 7 December 2026 recovery review](docs/REVIEW_2026-12-07.md) for the latest branch/CI audit, user-approved engine constraints, unresolved archive provenance, fidelity gaps, and recovery gates. The [30 November 2026 review](docs/REVIEW_2026-11-30.md) remains available as historical evidence.
