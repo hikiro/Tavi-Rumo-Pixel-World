@@ -42,3 +42,16 @@ Do not claim an MP4 validates gameplay, do not claim source descriptions prove s
 ## Post-commit validation
 
 The documentation-only recovery commit 1a2660a64028e96970f3e5962d0c2a660c1fff43 triggered [GitHub Actions run 46326090200](https://github.com/hikiro/Tavi-Rumo-Pixel-World/actions/runs/46326090200). The run completed successfully on 2026-11-29 23:57:49 UTC. The source-check job ran npm test and reported: HTML source parse PASS; 1,680 procedural pose frames and 1,925 contact samples PASS (original source fidelity still not established); vendor reference SHA, 16-bone GBot hierarchy, eight cutout textures, finite pivots, and license checks PASS. No code or asset files were changed by the recovery review. This CI result validates repository checks only, not visual fidelity or native Godot/browser playback.
+
+
+## Review — 2026-12-07 (recovery branch)
+
+- Rechecked repository metadata, both branches, recent commits, open issues/PRs, recursive recovery tree, manifest, workflow definition, test sources, latest Actions run and its job steps.
+- Branch heads remain main `adbbc265df8fdea12d0e71ef1d746864bed7045d` and recovery `ffeb39720320917e4cb5204c8ff233c2b2cbbf27` before this documentation update; recovery was 2 ahead / 0 behind. No newer source commits were found.
+- No open PRs. Issue #1 remains the sole open blocker and was last updated 2026-11-22.
+- Latest existing CI was run 46326166568 on 2026-11-29 23:58:43 UTC, success, for recovery commit ffeb397. Its source-check job ran npm test. That suite includes the provisional V0.2 rig geometry test (1,680 poses / 1,925 contact samples), static inline-HTML parsing, and third-party reference source/hierarchy/license checks. It does not certify V5 fidelity, original artwork, native Godot playback, or interactive game behavior. The V0.2 test remains a quarantined experimental regression fixture only.
+- Manifest still declares all six original artifacts local-only/not in Drive and absent from the repository. Issue/manifest filename and path discrepancies remain unresolved; do not rename or infer source bytes without checking actual archives.
+- User-approved constraints reconfirmed: immutable DINO V5 six-file core; Tavi yellow helmet/red jacket/blue trousers and historical 96px 19-part-per-direction target; Rumo green body/orange spikes/original silhouette and nine independently pivoted layers; reject V0.2 as baseline; use reference-point rigging; keep GBot and MIT cutout references separate; Godot 4.7 is not an approved replacement engine.
+- Fidelity gaps remain: original art/layers, measured pivots and transforms, full four-direction motion, contact/weight/root-motion, original collision/game logic, native runtime and original-vs-reconstruction comparisons.
+- Documentation-only update: added docs/REVIEW_2026-12-07.md, linked it from README, and recorded this entry. No runtime, asset, vendor, rig or original engine files changed; main remains untouched.
+- Recovery remains BLOCKED until authentic archives are located and SHA-256 verified. Keep issue #1 open; preserve originals byte-for-byte under legacy/original-v5/ before any integration.
